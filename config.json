@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "node",
+  "upstream": {
+    "repository": "archive/github-actions-slack",
+    "synced_tag": "v3.1.0",
+    "synced_commit": "433fef9978d3adae73168bfc9c5a7ce722780231",
+    "archived": false
+  }
+}
